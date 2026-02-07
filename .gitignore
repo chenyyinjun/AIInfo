@@ -174,3 +174,10 @@
 *.lz
 *.lzma
 *.iso
+backend/node_modules/
+backend/database.sqlite
+backend/.env
+
+frontend/node_modules/
+
+.DS_Store
